@@ -1,5 +1,6 @@
 # Dependency Radar · История прогонов
 
+- [Прогон №21](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Dependency-Radar-·-Прогон-21)
 - [Прогон №20](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Dependency-Radar-·-Прогон-20)
 - [Прогон №19](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Dependency-Radar-·-Прогон-19)
 - [Прогон №18](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Dependency-Radar-·-Прогон-18)
