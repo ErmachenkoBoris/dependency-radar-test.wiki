@@ -1,3 +1,3 @@
-[Открыть прогон №6](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Radar-Run-6)
+[Открыть прогон №6](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Dependency-Radar-·-Прогон-6)
 
 [Все прогоны](https://github.com/ErmachenkoBoris/dependency-radar-test/wiki/Radar-Runs)
