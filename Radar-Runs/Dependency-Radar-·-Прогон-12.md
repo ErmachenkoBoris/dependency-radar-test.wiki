@@ -2,9 +2,21 @@
 
 Dependency Radar проверяет объявления в `package.json`, чтобы найти проекты для обновления.
 
-Проектов для проверки — **3**. Искомые пакеты — `@angular/core`, `axios`, `typescript`.
+## Параметры запуска
 
-| Пакет | В скольких проектах найден | Доля от всей выборки |
+| Параметр | Значение |
+|---|---|
+| Группы и их подгруппы | — |
+| Отдельные проекты | `ermachenkoboris/dependency-radar-test`, `ermachenkoboris/dashboard-admin-ts`, `ermachenkoboris/angularhomework5`, `ermachenkoboris/spoon-knife` |
+| Исключённые группы и их подгруппы | — |
+| Исключённые проекты | `ermachenkoboris/spoon-knife` |
+| Искомые npm-пакеты | `@angular/core`, `axios`, `typescript` |
+
+## В каких проектах нашли пакеты
+
+Проектов для проверки — **3** после исключений. В эту выборку входят и проекты без искомого пакета.
+
+| Пакет | В скольких проектах найден | Доля от всех выбранных (из 3) |
 |---|---:|---:|
 | `typescript` | 3 | 100% |
 | `@angular/core` | 2 | 66,67% |
@@ -34,15 +46,5 @@ Dependency Radar проверяет объявления в `package.json`, чт
 | Мажор | Проектов | Доля среди проектов с пакетом (из 1) |
 |---:|---:|---:|
 | 0 | 1 | 100% |
-
-## Где искали
-
-| Параметр | Значение |
-|---|---|
-| Группы и их подгруппы | — |
-| Отдельные проекты | `ermachenkoboris/dependency-radar-test`, `ermachenkoboris/dashboard-admin-ts`, `ermachenkoboris/angularhomework5`, `ermachenkoboris/spoon-knife` |
-| Исключённые группы и их подгруппы | — |
-| Исключённые проекты | `ermachenkoboris/spoon-knife` |
-| Искомые npm-пакеты | `@angular/core`, `axios`, `typescript` |
 
 [Открыть запуск CI](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/48385714459) · [Проекты, манифесты и ошибки](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/48385714459/artifacts/16323738789)
