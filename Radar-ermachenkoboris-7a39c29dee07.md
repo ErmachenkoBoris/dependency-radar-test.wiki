@@ -1,8 +1,8 @@
-# Dependency Radar · GitHub · ErmachenkoBoris
+# Dependency Radar · Публичные неархивные репозитории GitHub · ErmachenkoBoris
 
 Активных доступных проектов: **76**. Полностью проверено: **76**. С ошибками: **0**.
 
-[Проекты и манифесты](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/45692478307/artifacts/15058378960)
+[Проекты и манифесты](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/48382632589/artifacts/16323726897)
 
 Доля считается от всех активных доступных проектов. Проект с несколькими мажорами учитывается в каждой соответствующей строке.
 
@@ -35,6 +35,6 @@
 
 Без однозначного мажора: 0. Объявляют peerDependencies: 0. Полностью проверены, пакет отсутствует: 55.
 
-[Запуск GitHub Actions](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/45692478307)
+[Запуск GitHub Actions](https://github.com/ErmachenkoBoris/dependency-radar-test/actions/runs/48382632589)
 
-<!-- radar-run=45692478307 -->
+<!-- radar-run=48382632589 -->
